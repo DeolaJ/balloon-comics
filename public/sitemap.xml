@@ -3,24 +3,159 @@
   
         <url>
           <loc>https://ballooncomics.com/about</loc>
-          <lastmod>2022-12-19T11:18:33.074Z</lastmod>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
           <changefreq>monthly</changefreq>
           <priority>1.0</priority>
         </url>
-      
         <url>
           <loc>https://ballooncomics.com</loc>
-          <lastmod>2022-12-19T11:18:33.074Z</lastmod>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
           <changefreq>monthly</changefreq>
           <priority>1.0</priority>
         </url>
-      
         <url>
           <loc>https://ballooncomics.com/roadmap</loc>
-          <lastmod>2022-12-19T11:18:33.074Z</lastmod>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
           <changefreq>monthly</changefreq>
           <priority>1.0</priority>
         </url>
-      
+        <url>
+          <loc>https://ballooncomics.com/characters</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/sad-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/happy-girlfriend</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/quiet-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/unloving-husband</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/shocked-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/heart-broken-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/disappointed-teacher</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/lazy-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/floating-head</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/rich-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/unfazed-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/excited-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/fierce-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/inquisitive-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/mischievous-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/disappointed-wife</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/employed-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/excited-guy</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/afro-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/bully</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/troubled-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
+        <url>
+          <loc>https://ballooncomics.com/characters/uninterested-girl</loc>
+          <lastmod>2026-12-30T15:11:36.593Z</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>1.0</priority>
+        </url>
 </urlset>
   

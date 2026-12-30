@@ -1,0 +1,662 @@
+[
+  {
+    "slug": "sad-girl",
+    "issue": "Alpha",
+    "frame": [51, 20, 280],
+    "name": "Sad Girl",
+    "alt": "A low ponytail, a worried frown and both hands on a tiny handbag.",
+    "hook": "She’s dressed. She’s outside. The plans have changed.",
+    "loves": {
+      "prop": "cake",
+      "text": "Birthdays with a dress code."
+    },
+    "hates": {
+      "prop": "phone",
+      "text": "“Sorry, just seeing this.”"
+    },
+    "carries": {
+      "prop": "bag",
+      "text": "A bag that fits one key."
+    },
+    "chat": "Sends “I’m here.” Then a photo for proof.",
+    "secret": "She likes going alone. She just needs a minute.",
+    "says": "You people.",
+    "series": "Already Outside",
+    "premise": "She gets to every outing just in time to find out what the group decided without her.",
+    "scene": [
+      "She checks the invite. White dress. Table for six. Seven sharp.",
+      "Her phone lights up. “We said next Friday now.”",
+      "She turns to the waiter. “Can you bring the six menus? Let me see something.”"
+    ]
+  },
+  {
+    "slug": "happy-girlfriend",
+    "issue": "Alpha",
+    "frame": [48, 13, 257],
+    "name": "Happy Girlfriend",
+    "alt": "Round glasses, a black headband and two palms turned up.",
+    "hook": "He mentioned it once in March. She’s had it wrapped since April.",
+    "loves": {
+      "prop": "gift",
+      "text": "A very specific hint."
+    },
+    "hates": {
+      "prop": "clock",
+      "text": "Waiting till midnight."
+    },
+    "carries": {
+      "prop": "glasses",
+      "text": "Her good glasses."
+    },
+    "chat": "Asks everyone to act normal. In the main group.",
+    "secret": "She hates surprises. She needs to run them.",
+    "says": "Act surprised.",
+    "series": "Don’t Tell Him",
+    "premise": "Every surprise needs an accomplice. She keeps picking the person it’s for.",
+    "scene": [
+      "She hands him the phone. “Help me distract somebody.”",
+      "He reads the message out loud. “Keep him busy till we bring his cake.”",
+      "She takes back the phone. “Good. Now go and look busy.”"
+    ]
+  },
+  {
+    "slug": "quiet-guy",
+    "issue": "Alpha",
+    "frame": [49, 15, 285],
+    "name": "Quiet Guy",
+    "alt": "A white head warmer, dot eyes and one curved arm across his chest.",
+    "hook": "He has plenty to say. You people are still talking.",
+    "loves": {
+      "prop": "tea",
+      "text": "Tea that’s gone cold."
+    },
+    "hates": {
+      "prop": "megaphone",
+      "text": "“Say a few words.”"
+    },
+    "carries": {
+      "prop": "hat",
+      "text": "His head warmer."
+    },
+    "chat": "Reads all 86 messages. Reacts to the first one.",
+    "secret": "His voice notes are nine minutes long. All drafts.",
+    "says": "Are you done?",
+    "series": "While You Were Talking",
+    "premise": "He solves the problem in the background. Everyone else is still debating it.",
+    "scene": [
+      "The group spends twenty minutes arguing about who should call the plumber.",
+      "Quiet Guy walks past in wet shorts. Nobody looks up.",
+      "“Fine, you call him.” Quiet Guy puts the broken tap on the table. “He’s gone.”"
+    ]
+  },
+  {
+    "slug": "unloving-husband",
+    "issue": "Alpha",
+    "frame": [49, 16, 238],
+    "name": "Unloving Husband",
+    "alt": "Pointed hair, hands in pockets and an orange line on the zip.",
+    "hook": "He remembers their anniversary. It’s the month he’s unsure of.",
+    "loves": {
+      "prop": "remote",
+      "text": "The last ten minutes."
+    },
+    "hates": {
+      "prop": "cake",
+      "text": "“Guess what today is.”"
+    },
+    "carries": {
+      "prop": "keys",
+      "text": "The spare car key."
+    },
+    "chat": "Replies “Thanks dear” to a bank alert.",
+    "secret": "He saves every card she writes him.",
+    "says": "Since when?",
+    "series": "In My Defence",
+    "premise": "He gets one chance to explain himself. He always asks a follow-up question.",
+    "scene": [
+      "“You didn’t get me flowers.” He points at the vase.",
+      "She pulls a tiny card out of the roses. “To my favourite customer.”",
+      "He looks offended. “Do you know how much I spent to earn those?”"
+    ]
+  },
+  {
+    "slug": "shocked-guy",
+    "issue": "Alpha",
+    "frame": [51, 15, 248],
+    "name": "Shocked Guy",
+    "alt": "A messy fringe, a half-open mouth and a loose T-shirt over shorts.",
+    "hook": "Every story is breaking news. Even the one he told you.",
+    "loves": {
+      "prop": "phone",
+      "text": "A forwarded message."
+    },
+    "hates": {
+      "prop": "alert",
+      "text": "Spoilers. Especially facts."
+    },
+    "carries": {
+      "prop": "camera",
+      "text": "A blurry photo."
+    },
+    "chat": "Types “WHAT?” while the voice note is loading.",
+    "secret": "He starts most of the rumours that shock him.",
+    "says": "Ehn?!",
+    "series": "Who Told You?",
+    "premise": "He traces each outrageous rumour back to the one person he trusts.",
+    "scene": [
+      "“They’re closing the office!” He runs round showing everyone the message.",
+      "Employed Girl scrolls up. It’s his number.",
+      "He reads the last line. “Ah. At five.”"
+    ]
+  },
+  {
+    "slug": "heart-broken-girl",
+    "issue": "Alpha",
+    "frame": [50, 15, 222],
+    "name": "Heart-broken Girl",
+    "alt": "A broken orange heart on an oversized shirt, one sleeve up to her face.",
+    "hook": "She’s moved on. The playlist is taking a bit longer.",
+    "loves": {
+      "prop": "pillow",
+      "text": "The cold side."
+    },
+    "hates": {
+      "prop": "heart",
+      "text": "A song they both liked."
+    },
+    "carries": {
+      "prop": "phone",
+      "text": "A very long block list."
+    },
+    "chat": "Deletes a message. Then asks who saw it.",
+    "secret": "She still knows his number. And his mum’s.",
+    "says": "I’m fine jare.",
+    "series": "Last Last Message",
+    "premise": "She finds one more entirely practical reason to get back in touch.",
+    "scene": [
+      "She records a goodbye voice note. Deletes it. Records a shorter one.",
+      "Her friend asks, “What do you still have at his place?”",
+      "She looks straight ahead. “My Netflix profile. I’m on season six.”"
+    ]
+  },
+  {
+    "slug": "disappointed-teacher",
+    "issue": "Alpha",
+    "frame": [48, 17, 199],
+    "name": "Disappointed Teacher",
+    "alt": "A knitted hat, low glasses and a book tucked firmly under one arm.",
+    "hook": "She marked the first script. The rest can wait till Monday.",
+    "loves": {
+      "prop": "book",
+      "text": "The answer at the back."
+    },
+    "hates": {
+      "prop": "alert",
+      "text": "“Will this come out?”"
+    },
+    "carries": {
+      "prop": "notes",
+      "text": "A list of excuses."
+    },
+    "chat": "Corrects the spelling in her own birthday wishes.",
+    "secret": "She uses the answer at the back too.",
+    "says": "See me.",
+    "series": "Show Your Working",
+    "premise": "A perfectly ordinary adult tries to get a perfectly ordinary answer past her.",
+    "scene": [
+      "The waiter drops the bill. She puts on her glasses.",
+      "She circles the service charge and calls him back.",
+      "He brings a calculator. She shakes her head. “In your own words.”"
+    ]
+  },
+  {
+    "slug": "lazy-guy",
+    "issue": "Alpha",
+    "frame": [51, 14, 222],
+    "name": "Lazy Guy",
+    "alt": "A blue cap pulled low, a hand in his pocket and a steaming blue cup.",
+    "hook": "He’s found a shortcut. It’ll take all day to set up.",
+    "loves": {
+      "prop": "pillow",
+      "text": "Five more minutes."
+    },
+    "hates": {
+      "prop": "clock",
+      "text": "The second alarm."
+    },
+    "carries": {
+      "prop": "tea",
+      "text": "Tea. No stirring."
+    },
+    "chat": "Votes for a venue within sight of his sofa.",
+    "secret": "He gets up early to cancel his plans.",
+    "says": "Must we go?",
+    "series": "A Lot of Work",
+    "premise": "He’ll do almost anything to avoid one small chore.",
+    "scene": [
+      "His tea is on the table. The table is just out of reach.",
+      "He ties two belts together, hooks the table leg and pulls.",
+      "The cup slides over. He smiles. The sugar is back where he started."
+    ]
+  },
+  {
+    "slug": "floating-head",
+    "issue": "Alpha",
+    "frame": [49, 32, 182],
+    "name": "Floating Head",
+    "alt": "A peach cap with long flaps frames a small floating face.",
+    "hook": "Turns up whenever somebody says they need a hand.",
+    "loves": {
+      "prop": "hat",
+      "text": "A good snug fit."
+    },
+    "hates": {
+      "prop": "shoe",
+      "text": "Full-length photos."
+    },
+    "carries": {
+      "prop": "alert",
+      "text": "An unsolicited opinion."
+    },
+    "chat": "Drops in halfway through a fight. Takes both sides.",
+    "secret": "Can leave at any time. Always stays for gist.",
+    "says": "Go on.",
+    "series": "Just Passing",
+    "premise": "A face drifts into a private conversation at the worst possible moment.",
+    "scene": [
+      "Two friends shut the windows, draw the curtains and lock the door.",
+      "“At least it’s just us.” A peach cap rises between the sofa cushions.",
+      "“Yes. Just us. So what did he say?”"
+    ]
+  },
+  {
+    "slug": "rich-girl",
+    "issue": "Alpha",
+    "frame": [50, 16, 158],
+    "name": "Rich Girl",
+    "alt": "A small orange bow, long bubble braids and notes held close to her chest.",
+    "hook": "She’s paying. Please let her finish calculating your share.",
+    "loves": {
+      "prop": "money",
+      "text": "Exact change."
+    },
+    "hates": {
+      "prop": "pizza",
+      "text": "An uneven split."
+    },
+    "carries": {
+      "prop": "notes",
+      "text": "A very small ledger."
+    },
+    "chat": "Posts the total before the food arrives.",
+    "secret": "She still owes Lazy Guy for one sweet.",
+    "says": "Send your part.",
+    "series": "My Treat",
+    "premise": "She picks up the bill and discovers a new definition of generosity.",
+    "scene": [
+      "“Relax. Dinner’s on me.” Everyone orders extra meat.",
+      "She pays, opens her notes and starts typing.",
+      "“What? I said dinner. You people also drank water.”"
+    ]
+  },
+  {
+    "slug": "unfazed-guy",
+    "issue": "Alpha",
+    "frame": [50, 16, 235],
+    "name": "Unfazed Guy",
+    "alt": "Dark brows, an orange-trimmed top and both backpack straps on.",
+    "hook": "He packed for this. Whatever this is.",
+    "loves": {
+      "prop": "rain",
+      "text": "Bad weather."
+    },
+    "hates": {
+      "prop": "gift",
+      "text": "A genuine surprise."
+    },
+    "carries": {
+      "prop": "pack",
+      "text": "A bag with a spare bag."
+    },
+    "chat": "Replies with a thumbs up to an evacuation notice.",
+    "secret": "He rehearses being calm in the mirror.",
+    "says": "I know.",
+    "series": "In the Bag",
+    "premise": "The emergency keeps getting more specific. His backpack keeps up.",
+    "scene": [
+      "It starts raining indoors. He hands out umbrellas.",
+      "“What about the fish?” He pulls out a bowl.",
+      "Someone asks for a pen. He freezes. “Blue or black?”"
+    ]
+  },
+  {
+    "slug": "excited-girl",
+    "issue": "Alpha",
+    "frame": [47, 19, 218],
+    "name": "Excited Girl",
+    "alt": "Braids swept back, eyes shut and both hands clasped under her chin.",
+    "hook": "You have news. She’s already picked a colour for the aso ebi.",
+    "loves": {
+      "prop": "gift",
+      "text": "An unopened envelope."
+    },
+    "hates": {
+      "prop": "clock",
+      "text": "“I’ll tell you later.”"
+    },
+    "carries": {
+      "prop": "cake",
+      "text": "A reason to celebrate."
+    },
+    "chat": "Starts a countdown before anyone sets a date.",
+    "secret": "Practises her surprised face just in case.",
+    "says": "I knew it!",
+    "series": "Big Announcement",
+    "premise": "She throws the party first and gets the details when the guest arrives.",
+    "scene": [
+      "“He finally asked me!” Confetti. Screaming. A cake appears.",
+      "“Let me finish. He asked me to move my car.”",
+      "She wipes the icing off one word. “Congrats on the car!”"
+    ]
+  },
+  {
+    "slug": "fierce-girl",
+    "issue": "Alpha",
+    "frame": [49, 14, 151],
+    "name": "Fierce Girl",
+    "alt": "Short curls, striped sleeves, drawstring shorts and one raised fist.",
+    "hook": "She came to have fun. Who’s keeping score?",
+    "loves": {
+      "prop": "trophy",
+      "text": "A friendly rivalry."
+    },
+    "hates": {
+      "prop": "clock",
+      "text": "A time limit."
+    },
+    "carries": {
+      "prop": "shoe",
+      "text": "Her running shoes."
+    },
+    "chat": "Turns the birthday poll into a knockout round.",
+    "secret": "She practises her losing smile. Still waiting to use it.",
+    "says": "Best of three.",
+    "series": "Friendly Match",
+    "premise": "Someone suggests a harmless activity. She finds a way to win it.",
+    "scene": [
+      "“First person to fall asleep wins.” Lazy Guy is already snoring.",
+      "She lies down in her trainers. One eye opens. Then both.",
+      "She shakes him awake. “False start.”"
+    ]
+  },
+  {
+    "slug": "inquisitive-girl",
+    "issue": "Alpha",
+    "frame": [49, 20, 248],
+    "name": "Inquisitive Girl",
+    "alt": "Loose hair, an open jacket and both hands behind her head.",
+    "hook": "She has one small question. It has four parts.",
+    "loves": {
+      "prop": "search",
+      "text": "A missing detail."
+    },
+    "hates": {
+      "prop": "phone",
+      "text": "A cropped screenshot."
+    },
+    "carries": {
+      "prop": "notes",
+      "text": "Follow-up questions."
+    },
+    "chat": "Quotes a message from two Christmases ago.",
+    "secret": "She knew the answer before she asked.",
+    "says": "Which of them?",
+    "series": "Just Asking",
+    "premise": "One innocent question pulls a very long thread.",
+    "scene": [
+      "“I’m with the boys.” She nods. “Which boys?”",
+      "He sends a group photo. She zooms in on the window.",
+      "“Lovely. How was Christmas?” It’s June."
+    ]
+  },
+  {
+    "slug": "mischievous-guy",
+    "issue": "Alpha",
+    "frame": [50, 23, 263],
+    "name": "Mischievous Guy",
+    "alt": "A tilted head, a long jacket and a tiny smile.",
+    "hook": "He’s just here to help. Check what he’s holding.",
+    "loves": {
+      "prop": "remote",
+      "text": "An unlabelled button."
+    },
+    "hates": {
+      "prop": "camera",
+      "text": "Security footage."
+    },
+    "carries": {
+      "prop": "keys",
+      "text": "Somebody else’s keys."
+    },
+    "chat": "Changes the group name and asks what happened.",
+    "secret": "Saves every prank under his real name.",
+    "says": "Who, me?",
+    "series": "Small Experiment",
+    "premise": "He makes one tiny change, then sticks around to watch the damage.",
+    "scene": [
+      "He swaps the labels on two identical lunch bags.",
+      "Both owners open theirs, shrug and carry on eating.",
+      "He opens his own bag. Two labels. No lunch."
+    ]
+  },
+  {
+    "slug": "disappointed-wife",
+    "issue": "Alpha",
+    "frame": [50, 19, 286],
+    "name": "Disappointed Wife",
+    "alt": "A dark hairband, a long skirt and both hands clasped behind her.",
+    "hook": "She gives him time to think. He uses it to keep talking.",
+    "loves": {
+      "prop": "tea",
+      "text": "A quiet morning."
+    },
+    "hates": {
+      "prop": "alert",
+      "text": "“Hear me out.”"
+    },
+    "carries": {
+      "prop": "camera",
+      "text": "Evidence from last time."
+    },
+    "chat": "Sends a date, a time and one screenshot.",
+    "secret": "She knows the excuse. She wants to hear the delivery.",
+    "says": "Continue.",
+    "series": "Try Again",
+    "premise": "Her husband gets a second take. Somehow it makes the first one sound better.",
+    "scene": [
+      "He says he missed her call because his phone was dead.",
+      "She plays a video of him filming the match. He thinks for a second.",
+      "“That was the front camera.” She takes a sip. “Continue.”"
+    ]
+  },
+  {
+    "slug": "employed-girl",
+    "issue": "Alpha",
+    "frame": [49, 17, 259],
+    "name": "Employed Girl",
+    "alt": "Hair in a bun, a fitted dress and a black bag over one shoulder.",
+    "hook": "She’s on leave. Her laptop came too.",
+    "loves": {
+      "prop": "money",
+      "text": "The salary alert."
+    },
+    "hates": {
+      "prop": "phone",
+      "text": "“Quick one.”"
+    },
+    "carries": {
+      "prop": "bag",
+      "text": "A bag full of chargers."
+    },
+    "chat": "Sends an out-of-office reply to the family group.",
+    "secret": "She misses the office gist by 10 am.",
+    "says": "Is it urgent?",
+    "series": "Annual Leave",
+    "premise": "She tries to take one uninterrupted day off work.",
+    "scene": [
+      "She switches off her work phone and sinks into a salon chair.",
+      "The hairdresser spins her round. “Your colleague said to check your mail.”",
+      "She stares into the mirror. “Did she at least send the attachment?”"
+    ]
+  },
+  {
+    "slug": "excited-guy",
+    "issue": "Alpha",
+    "frame": [53, 20, 191],
+    "name": "Excited Guy",
+    "alt": "A dark scarf trailing behind two arms thrown high in the air.",
+    "hook": "He heard the first half of the sentence. That was enough.",
+    "loves": {
+      "prop": "megaphone",
+      "text": "Making an entrance."
+    },
+    "hates": {
+      "prop": "book",
+      "text": "Terms and conditions."
+    },
+    "carries": {
+      "prop": "trophy",
+      "text": "A victory speech."
+    },
+    "chat": "Sends a sticker before the news lands.",
+    "secret": "He once celebrated a fine. Gold envelope.",
+    "says": "Let’s go!",
+    "series": "Hold On First",
+    "premise": "He commits to the celebration before anyone can finish speaking.",
+    "scene": [
+      "“We’ve been selected…” He leaps up and hugs the entire row.",
+      "“…to stack the chairs.” Everyone sits back down.",
+      "He grabs two chairs. “Let’s go! Stack them by colour!”"
+    ]
+  },
+  {
+    "slug": "afro-girl",
+    "issue": "Alpha",
+    "frame": [49, 15, 238],
+    "name": "Afro Girl",
+    "alt": "A cloud of curls, a tucked T-shirt and one hand at her temple.",
+    "hook": "She picked the spot. Getting everybody there is another matter.",
+    "loves": {
+      "prop": "camera",
+      "text": "A proper group photo."
+    },
+    "hates": {
+      "prop": "rain",
+      "text": "Rain after wash day."
+    },
+    "carries": {
+      "prop": "phone",
+      "text": "A fully charged phone."
+    },
+    "chat": "Pins the location. Pins it again. Calls you.",
+    "secret": "She likes the hour she gets there before everyone.",
+    "says": "I sent the pin.",
+    "series": "Same Place",
+    "premise": "Every friend has a different idea of where they agreed to meet.",
+    "scene": [
+      "She calls from the restaurant. “What can you see?”",
+      "“A pharmacy, a blue gate and a suya stand.” She looks up. Perfect.",
+      "“Turn around.” He does. “Ah. I’m still on Street View.”"
+    ]
+  },
+  {
+    "slug": "bully",
+    "issue": "Alpha",
+    "frame": [50, 11, 273],
+    "name": "Bully",
+    "alt": "Arms folded, feet planted wide and one eyebrow raised.",
+    "hook": "Talks a very good game until somebody brings out the rules.",
+    "loves": {
+      "prop": "megaphone",
+      "text": "Having the last word."
+    },
+    "hates": {
+      "prop": "book",
+      "text": "The rule book."
+    },
+    "carries": {
+      "prop": "shoe",
+      "text": "Very loud shoes."
+    },
+    "chat": "Threatens to leave. Waits for someone to stop him.",
+    "secret": "He practises apologies in the lift.",
+    "says": "Say it again.",
+    "series": "Say It Again",
+    "premise": "He picks the smallest fight in the room. It always grows legs.",
+    "scene": [
+      "“Who took my seat?” Everyone points at a little girl eating cake.",
+      "She looks him up and down. “Say please.”",
+      "He unfolds his arms. “Please. And where did you get the cake?”"
+    ]
+  },
+  {
+    "slug": "troubled-girl",
+    "issue": "Beta",
+    "frame": [51, 10, 195],
+    "name": "Troubled Girl",
+    "alt": "A pale halo over a black bob, a patterned blouse and a wispy tail.",
+    "hook": "She can disappear at will. She still waves goodbye for ten minutes.",
+    "loves": {
+      "prop": "pillow",
+      "text": "An early night."
+    },
+    "hates": {
+      "prop": "phone",
+      "text": "An unread message."
+    },
+    "carries": {
+      "prop": "rain",
+      "text": "A cloud of worry."
+    },
+    "chat": "Writes “No worries” and worries about the full stop.",
+    "secret": "She haunts one flat because she left her charger.",
+    "says": "Was that rude?",
+    "series": "Still Here",
+    "premise": "Every unfinished conversation pulls her back through the wall.",
+    "scene": [
+      "She floats away from a party. “Thanks for having me!”",
+      "Half her face reappears. “Did I say goodbye to your mum?”",
+      "“You did.” A pause. “Did she say it back?”"
+    ]
+  },
+  {
+    "slug": "uninterested-girl",
+    "issue": "Beta",
+    "frame": [43, 11, 208],
+    "name": "Uninterested Girl",
+    "alt": "Two horns, a short bob, heart prints and one outstretched hand.",
+    "hook": "She didn’t want to come. She’ll need the full story when she leaves.",
+    "loves": {
+      "prop": "pizza",
+      "text": "The corner seat."
+    },
+    "hates": {
+      "prop": "camera",
+      "text": "A compulsory photo."
+    },
+    "carries": {
+      "prop": "food",
+      "text": "Food for the road."
+    },
+    "chat": "Mutes the chat. Somehow knows who left at 2 am.",
+    "secret": "She runs a second chat for the highlights.",
+    "says": "I’m leaving.",
+    "series": "On My Way Out",
+    "premise": "She makes it as far as the door before the conversation gets good.",
+    "scene": [
+      "She says goodbye, picks up her takeaway and reaches for the handle.",
+      "Behind her, someone whispers, “Anyway, the wedding is off.”",
+      "She locks the door from the inside. “Who wants a plate?”"
+    ]
+  }
+]

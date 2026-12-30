@@ -8,9 +8,11 @@ This project was bootstrapped with [`create-next-app`](https://github.com/vercel
 
 ### Getting Started
 
+Use Node.js 22.x and Yarn Classic (1.x). If you use nvm, run `nvm install` in the project directory to match Vercel.
+
     git clone https://github.com/DeolaJ/balloon-comics.git
     cd balloon-comics
-    yarn install
+    yarn install --frozen-lockfile
 
 ### Development
 

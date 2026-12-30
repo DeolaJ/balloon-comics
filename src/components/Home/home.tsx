@@ -1,5 +1,6 @@
 import { FC } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 import ErrorBoundary from '../Shared/ErrorBoundary';
 import ComicsTemplates from './components/ComicsTemplates';
@@ -58,8 +59,13 @@ const Home: FC<ComicsTemplatesProps> = ({ comicsTemplates }) => {
             width={1640}
             height={924}
             layout="intrinsic"
-            alt="hero illustration"
+            alt="Sad Girl, Happy Girlfriend, Quiet Guy, Unloving Husband and Shocked Guy"
           />
+          <Link href="/characters">
+            <a className="inline-block mt-6 px-6 py-3 border-2 border-black text-black hover:text-white hover:bg-black">
+              Meet the full cast →
+            </a>
+          </Link>
         </ImageWrapper>
       </MidSectionWrapper>
 

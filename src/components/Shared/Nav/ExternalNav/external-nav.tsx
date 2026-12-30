@@ -13,6 +13,11 @@ const navItems = [
     link: '/',
   },
   {
+    id: 4,
+    text: 'Characters',
+    link: '/characters',
+  },
+  {
     id: 2,
     text: 'About',
     link: '/about',
@@ -26,7 +31,7 @@ const navItems = [
 
 const ExternalNav: FC = () => {
   const router = useRouter();
-  const path = router.pathname;
+  const path = router.pathname.startsWith('/characters/') ? '/characters' : router.pathname;
   const [scrolling, setScrolling] = useState(false);
 
   const scrollHandler = useRef(() => {

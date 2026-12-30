@@ -31,8 +31,8 @@ const roadmap = [
         checked: true,
       },
       {
-        text: 'Create the individual pages for each characters',
-        checked: false,
+        text: 'Create an individual page for each character',
+        checked: true,
       },
     ],
   },
